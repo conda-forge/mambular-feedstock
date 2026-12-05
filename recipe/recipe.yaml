@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: mambular
-  version: 2.1.0
+  version: "2.1.1"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://github.com/basf/mamba-tabular/archive/v${{ version }}.tar.gz
-  sha256: d30309998022e011c6cf132ad3837276aa372a3c643f96a052e757d23263d2f9
+  sha256: e94b9f74617a974d9890d8d00083e9b63adaebcff638f3cbe3a9817a22330762
 
 build:
   number: 0
